@@ -4,7 +4,7 @@ Country GitHub user rankings, SVG badges and copyable snippets. This README is u
 
 | Countries | Current users | Retained users | Total users |
 | ---: | ---: | ---: | ---: |
-| 140 | 121193 | 6154 | 127347 |
+| 140 | 121192 | 6214 | 127406 |
 
 ## Countries
 
@@ -22,7 +22,7 @@ Country GitHub user rankings, SVG badges and copyable snippets. This README is u
 | 10 | [Azerbaijan](markdown/azerbaijan.md) | 979 | 0 | 979 | public contributions |
 | 11 | [Bahrain](markdown/bahrain.md) | 856 | 77 | 933 | public contributions |
 | 12 | [Bangladesh](markdown/bangladesh.md) | 976 | 0 | 976 | public contributions |
-| 13 | [Belarus](markdown/belarus.md) | 985 | 0 | 985 | public contributions |
+| 13 | [Belarus](markdown/belarus.md) | 984 | 60 | 1044 | public contributions |
 | 14 | [Belgium](markdown/belgium.md) | 930 | 0 | 930 | public contributions |
 | 15 | [Benin](markdown/benin.md) | 878 | 0 | 878 | public contributions |
 | 16 | [Bhutan](markdown/bhutan.md) | 733 | 0 | 733 | public contributions |
@@ -150,7 +150,7 @@ Country GitHub user rankings, SVG badges and copyable snippets. This README is u
 | 138 | [Yemen](markdown/yemen.md) | 931 | 137 | 1068 | public contributions |
 | 139 | [Zambia](markdown/zambia.md) | 900 | 97 | 997 | public contributions |
 | 140 | [Zimbabwe](markdown/zimbabwe.md) | 925 | 101 | 1026 | public contributions |
-| | **Total** | **121193** | **6154** | **127347** | |
+| | **Total** | **121192** | **6214** | **127406** | |
 
 **Current users** appear in the latest source snapshot for that country. **Retained users** appeared in earlier cached lists but are absent from that snapshot. Their badges display `> N`, where `N` is the country's current user count. **Total users** includes both current and retained users.
 
