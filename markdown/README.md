@@ -4,7 +4,7 @@ Country GitHub user rankings, SVG badges and copyable snippets. This README is u
 
 | Countries | Current users | Retained users | Total users |
 | ---: | ---: | ---: | ---: |
-| 140 | 120230 | 7929 | 128159 |
+| 140 | 119978 | 8204 | 128182 |
 
 ## Countries
 
@@ -39,7 +39,7 @@ Country GitHub user rankings, SVG badges and copyable snippets. This README is u
 | 27 | [Chad](chad.md) | 259 | 2 | 261 | public contributions |
 | 28 | [Chile](chile.md) | 270 | 686 | 956 | public contributions |
 | 29 | [China](china.md) | 922 | 0 | 922 | public contributions |
-| 30 | [Colombia](colombia.md) | 968 | 0 | 968 | public contributions |
+| 30 | [Colombia](colombia.md) | 716 | 275 | 991 | public contributions |
 | 31 | [Congo](congo.md) | 728 | 0 | 728 | public contributions |
 | 32 | [Croatia](croatia.md) | 960 | 0 | 960 | public contributions |
 | 33 | [Cuba](cuba.md) | 922 | 0 | 922 | public contributions |
@@ -150,7 +150,7 @@ Country GitHub user rankings, SVG badges and copyable snippets. This README is u
 | 138 | [Yemen](yemen.md) | 931 | 137 | 1068 | public contributions |
 | 139 | [Zambia](zambia.md) | 900 | 97 | 997 | public contributions |
 | 140 | [Zimbabwe](zimbabwe.md) | 925 | 101 | 1026 | public contributions |
-| | **Total** | **120230** | **7929** | **128159** | |
+| | **Total** | **119978** | **8204** | **128182** | |
 
 **Current users** appear in the latest source snapshot for that country. **Retained users** appeared in earlier cached lists but are absent from that snapshot. Their badges display `> N`, where `N` is the country's current user count. **Total users** includes both current and retained users.
 
